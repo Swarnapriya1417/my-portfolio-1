@@ -11,7 +11,7 @@
       margin: 0;
     }
 
-    /* NAVIGATION */
+    /* NAVBAR */
     nav{
       background: darkblue;
       padding: 10px;
@@ -33,21 +33,6 @@
       margin-top: 20px;
     }
 
-    section{
-      background: white;
-      margin: 20px;
-      padding: 20px;
-      border-radius: 10px;
-      width: 80%;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    ul{
-      list-style:none;
-      padding:0;
-    }
-
     img{
       border-radius: 50%;
       margin-top: 10px;
@@ -64,7 +49,25 @@
     }
 
     button:hover{
+      transform: scale(1.05);
+      transition: 0.3s;
       background: navy;
+    }
+
+    section{
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    ul{
+      list-style:none;
+      padding:0;
     }
 
     #projects div{
@@ -73,13 +76,17 @@
       padding: 10px;
       border-radius: 10px;
     }
+
+    a{
+      text-decoration:none;
+    }
   </style>
 
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
+  <!-- NAVBAR -->
   <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
@@ -88,7 +95,7 @@
   </nav>
 
   <!-- HEADER -->
-  <h1>Welcome to My Portfolio</h1>
+  <h1>Swarnapriya | Web Developer</h1>
 
   <img src="https://via.placeholder.com/150" alt="My Photo" width="150">
 
@@ -100,8 +107,11 @@
 
   <!-- ABOUT -->
   <section id="about">
-    <h2>Name: Swarnapriya</h2>
-    <p>Hi! I am learning HTML, CSS and GitHub. My goal is to become a web developer.</p>
+    <h2>About Me</h2>
+    <p>
+      Hi! I am learning HTML, CSS and GitHub.
+      My goal is to become a web developer.
+    </p>
   </section>
 
   <!-- SKILLS -->
@@ -120,7 +130,10 @@
 
     <div>
       <h3>Portfolio Website</h3>
-      <p>My first personal portfolio using HTML & CSS.</p>
+      <p>My first personal website using HTML & CSS.</p>
+      <a href="https://github.com/yourusername/my-portfolio" target="_blank">
+        GitHub Link
+      </a>
     </div>
 
     <div>
@@ -133,8 +146,8 @@
   <!-- CONTACT -->
   <section id="contact">
     <h2>Contact</h2>
-    <p>Email: prtiyauttamavelsingh@gmail.com</p>
-    <p>Phone: 8015420956</p>
+    <p>Email: yourmail@gmail.com</p>
+    <p>Phone: 1234567890</p>
   </section>
 
 </body>
